@@ -7,8 +7,26 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
-
+    <div class="container">
+        <h2>Üdvözöllek!</h2>
+        <div class="tabs">
+          <button id="loginTab" class="active">Bejelentkezés</button>
+          <button id="registerTab">Regisztráció</button>
+        </div>
+        <div id="loginForm" class="form active">
+            <input type="text" id="e-mail" placeholder="E-mail" required>
+            <input type="password" id="loginPassword" placeholder="Jelszó" required>
+            <button id="loginButton">Bejelentkezés</button>
+            <p id="loginError" class="error-message"></p>
+        </div>
+        <div id="registerForm" class="form">
+            <input type="text" id="regEmail" placeholder="E-mail" required>
+            <input type="password" id="regPassword" placeholder="Jelszó" required>
+            <input type="password" id="confirmPassword" placeholder="Jelszó megerősítése" required>
+            <button id="registerButton">Regisztráció</button>
+            <p id="registerError" class="error-message"></p>
+        </div>
+    </div>
     <script src="script.js"></script>
 </body>
 </html>
