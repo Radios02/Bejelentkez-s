@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+  }
+  
+  .container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+  }
+  
+  h2 {
+    margin-bottom: 1rem;
+  }
+  
+  .tabs {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 1.5rem;
+  }
+  
+  .tabs button {
+    flex: 1;
+    padding: 0.5rem;
+    border: none;
+    cursor: pointer;
+    background: #eee;
+    transition: background 0.3s;
+    border-radius: 6px;
+    margin: 0 0.2rem;
+  }
+  
+  .tabs button.active {
+    background: #74ebd5;
+    font-weight: bold;
+  }
+  
+  form {
+    display: none;
+    text-align: left;
+  }
+  
+  form.active {
+    display: block;
+  }
+  
+  label {
+    display: block;
+    margin: 0.5rem 0 0.2rem;
+  }
+  
+  input {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .error {
+    color: red;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    min-height: 1em;
+  }
+  
+  button.submit {
+    margin-top: 1rem;
+    width: 100%;
+    padding: 0.6rem;
+    border: none;
+    border-radius: 6px;
+    background: #4CAF50;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  button.submit:hover {
+    background: #45a049;
+  }
+  
+  /* Modal háttér */
+  .modal {
+    display: none; /* alapból rejtve */
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+  }
+  
+  /* Modal tartalom */
+  .modal-content {
+    background: white;
+    border-radius: 12px;
+    width: 300px;
+    margin: 15% auto;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+  
+  .modal-content p {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+  }
+  
+  .modal-content button {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .modal-content button:hover {
+    background-color: #45a049;
+  }
+  

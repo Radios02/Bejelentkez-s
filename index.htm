@@ -1,32 +1,55 @@
 <!DOCTYPE html>
 <html lang="hu">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bejelentkezés</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bejelentkezés / Regisztráció</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h2>Üdvözöllek!</h2>
-        <div class="tabs">
-          <button id="loginTab" class="active">Bejelentkezés</button>
-          <button id="registerTab">Regisztráció</button>
-        </div>
-        <div id="loginForm" class="form active">
-            <input type="text" id="e-mail" placeholder="E-mail" required>
-            <input type="password" id="loginPassword" placeholder="Jelszó" required>
-            <button id="loginButton">Bejelentkezés</button>
-            <p id="loginError" class="error-message"></p>
-        </div>
-        <div id="registerForm" class="form">
-            <input type="text" id="regEmail" placeholder="E-mail" required>
-            <input type="password" id="regPassword" placeholder="Jelszó" required>
-            <input type="password" id="confirmPassword" placeholder="Jelszó megerősítése" required>
-            <button id="registerButton">Regisztráció</button>
-            <p id="registerError" class="error-message"></p>
-        </div>
+  <div class="container">
+    <h2>Üdvözöllek!</h2>
+    <div class="tabs">
+      <button id="loginTab" class="active">Bejelentkezés</button>
+      <button id="registerTab">Regisztráció</button>
     </div>
-    <script src="script.js"></script>
+
+    <!-- Bejelentkezés -->
+    <form id="loginForm" class="active">
+      <label for="loginEmail">Email:</label>
+      <input type="email" id="loginEmail" required>
+
+      <label for="loginPassword">Jelszó:</label>
+      <input type="password" id="loginPassword" required>
+
+      <div id="loginError" class="error"></div>
+      <button type="submit" class="submit">Bejelentkezés</button>
+    </form>
+
+    <!-- Regisztráció -->
+    <form id="registerForm">
+      <label for="registerEmail">Email:</label>
+      <input type="email" id="registerEmail" required>
+
+      <label for="registerPassword">Jelszó:</label>
+      <input type="password" id="registerPassword" required>
+
+      <label for="registerPassword2">Jelszó újra:</label>
+      <input type="password" id="registerPassword2" required>
+
+      <div id="registerError" class="error"></div>
+      <button type="submit" class="submit">Regisztráció</button>
+    </form>
+  </div>
+
+  <!-- Felugró kártya -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <p id="modalMessage"></p>
+      <button id="modalOk">OK</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
